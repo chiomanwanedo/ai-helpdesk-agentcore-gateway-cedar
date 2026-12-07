@@ -1,4 +1,4 @@
-# IT Helpdesk Agent with AgentCore Gateway and Cedar Policies
+# AI Helpdesk Agent with AgentCore Gateway and Cedar Policies
 
 An AI helpdesk assistant that can check whether a service is down, open tickets and reset test accounts, where **every tool call is checked by rules at the gateway, not by the model**. Built for Northwind IT, a fictional company, with practice data only.
 
