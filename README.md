@@ -15,7 +15,7 @@ No helpdesk role ───────────────────┘   
 | Tool | What it does | Changes anything? |
 |---|---|---|
 | `check_service_status` | Reads a status board (email, VPN, payroll, wiki) | No |
-| `create_ticket` | Writes a ticket; priority must be exactly P1 to P4 | Yes |
+| `create_ticket` | Writes a ticket. The tool accepts only P1, P2, P3 or P4; the gateway decides who may use each | Yes |
 | `reset_test_account` | Resets an account, **only if its record says `env = test`** | Yes |
 
 Every request is signed with the caller's IAM role, and the gateway checks the policies **before** the Lambda runs. A request for a tool that is not registered never reaches the Lambda.
